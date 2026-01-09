@@ -1,0 +1,245 @@
+<body bgcolor=#020817 text=white style="font-family:sans-serif;text-align:center;padding:20px">
+
+<style>
+  .card { cursor: pointer; transition: transform 0.2s; user-select: none; }
+  .card:active { transform: scale(0.95); }
+  .selected { border-color: white !important; background-color: #1a3a66 !important; box-shadow: 0 0 20px gold !important; }
+  .card-img { height: 80px; background: linear-gradient(135deg,#003366,#d4af37); border-radius: 5px; }
+  .hidden { display: none; }
+  .btn { background: linear-gradient(to bottom,#d4af37,#aa841e); color: black; padding: 15px 30px; border: none; font-weight: bold; border-radius: 50px; cursor: pointer; margin-top: 20px; }
+  select { background: #0a1a35; color: white; border: 1px solid gold; border-radius: 5px; }
+</style>
+
+<div id="step1">
+  <h1 style="color:gold">TOTS VOTING 2035/36</h1>
+  <p id="counter">Wähle: 1 TW | 4 ABW | 3 MF | 3 ST</p>
+
+  <h3 style="color:gold">TORHÜTER (Max 1)</h3>
+  <table align=center border=0 cellpadding=5>
+    <tr>
+      <td class="card" onclick="togglePlayer(this, 'tw', 1)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:100px">
+        <div class="card-img"></div><p style="font-size:12px"><b>R. COSTA</b><br>ADO</p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'tw', 1)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:100px">
+        <div class="card-img"></div><p style="font-size:12px"><b>PASVEERS</b><br>AJX</p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'tw', 1)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:100px">
+        <div class="card-img"></div><p style="font-size:12px"><b>OWUSU-O.</b><br>AZ</p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'tw', 1)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:100px">
+        <div class="card-img"></div><p style="font-size:12px"><b>BIELICA</b><br>NAC</p>
+      </td>
+    </tr>
+  </table>
+
+  <h3 style="color:gold">ABWEHR (Max 4)</h3>
+  <table align=center border=0 cellpadding=5>
+    <tr>
+      <td class="card" onclick="togglePlayer(this, 'abw', 4)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:90px">
+        <div class="card-img"></div><p style="font-size:11px"><b>EL KAROUANI</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'abw', 4)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:90px">
+        <div class="card-img"></div><p style="font-size:11px"><b>SUTALO</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'abw', 4)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:90px">
+        <div class="card-img"></div><p style="font-size:11px"><b>DEST</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'abw', 4)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:90px">
+        <div class="card-img"></div><p style="font-size:11px"><b>M. DEKKER</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'abw', 4)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:90px">
+        <div class="card-img"></div><p style="font-size:11px"><b>TSONGOUI</b></p>
+      </td>
+    </tr>
+    <tr>
+      <td class="card" onclick="togglePlayer(this, 'abw', 4)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:90px">
+        <div class="card-img"></div><p style="font-size:11px"><b>SANGARÉ</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'abw', 4)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:90px">
+        <div class="card-img"></div><p style="font-size:11px"><b>GASIOROWSKI</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'abw', 4)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:90px">
+        <div class="card-img"></div><p style="font-size:11px"><b>GOES</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'abw', 4)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:90px">
+        <div class="card-img"></div><p style="font-size:11px"><b>BAAS</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'abw', 4)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:90px">
+        <div class="card-img"></div><p style="font-size:11px"><b>HOPLAND</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'abw', 4)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:90px">
+        <div class="card-img"></div><p style="font-size:11px"><b>ROTS</b></p>
+      </td>
+    </tr>
+  </table>
+
+  <h3 style="color:gold">MITTELFELD (Max 3)</h3>
+  <table align=center border=0 cellpadding=5>
+    <tr>
+      <td class="card" onclick="togglePlayer(this, 'mf', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>SMITS</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'mf', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>DENDONKER</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'mf', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>BOOGARD</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'mf', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>DAVY</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'mf', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>DAAN</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'mf', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>BAKKER</b></p>
+      </td>
+    </tr>
+    <tr>
+      <td class="card" onclick="togglePlayer(this, 'mf', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>TIMBER</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'mf', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>GLOUKH</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'mf', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>MIJNAS</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'mf', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>KAMADA</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'mf', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>STEIJN</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'mf', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>SAIBARI</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'mf', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>TAYLOR</b></p>
+      </td>
+    </tr>
+  </table>
+
+  <h3 style="color:gold">STURM (Max 3)</h3>
+  <table align=center border=0 cellpadding=5>
+    <tr>
+      <td class="card" onclick="togglePlayer(this, 'st', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>KONADU</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'st', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>VLAHOVIC</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'st', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>SARR</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'st', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>DAVID</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'st', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>PARROT</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'st', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>V. LEEUWEN</b></p>
+      </td>
+    </tr>
+    <tr>
+      <td class="card" onclick="togglePlayer(this, 'st', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>GODTS</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'st', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>UEDA</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'st', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>JANSEN</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'st', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>OHIO</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'st', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>H.-MOUSSA</b></p>
+      </td>
+      <td class="card" onclick="togglePlayer(this, 'st', 3)" bgcolor=#0a1a35 style="border:2px solid gold;border-radius:10px;width:80px">
+        <div class="card-img"></div><p style="font-size:10px"><b>MAN</b></p>
+      </td>
+    </tr>
+  </table>
+  <button class="btn" onclick="nextStep()">WEITER ZU KAPITÄN & TRAINER</button>
+</div>
+
+<div id="step2" class="hidden">
+  <form action="https://formspree.io/f/mreezgpr" method="POST">
+    <h1 style="color:gold">FINALE AUSWAHL</h1>
+    
+    <input type="hidden" name="Gewaehlte_Elf" id="hiddenPlayers">
+
+    <h3 style="color:gold">KAPITÄN (Aus deiner 11)</h3>
+    <select id="capSelect" name="Kapitaen" style="padding:10px;width:250px"></select>
+
+    <h3 style="color:gold;margin-top:30px">12. MANN (Aus den Übrigen)</h3>
+    <select id="twelfthSelect" name="12_Mann" style="padding:10px;width:250px"></select>
+
+    <h3 style="color:gold;margin-top:30px">TRAINER DER SAISON</h3>
+    <select id="coachSelect" name="Trainer" style="padding:10px;width:250px">
+      <option>Quentin de Wit (Den Haag)</option>
+      <option>Fred Grim (Ajax)</option>
+      <option>Dick Schreuder (Nijmegen)</option>
+    </select>
+
+    <br><br>
+    <button type="submit" class="btn">VOTING ABSENDEN</button>
+  </form>
+</div>
+
+<script>
+let selected = { tw: [], abw: [], mf: [], st: [] };
+
+function togglePlayer(el, pos, max) {
+  const name = el.querySelector('b').innerText;
+  if (selected[pos].includes(name)) {
+    selected[pos] = selected[pos].filter(n => n !== name);
+    el.classList.remove('selected');
+  } else {
+    if (selected[pos].length < max) {
+      selected[pos].push(name);
+      el.classList.add('selected');
+    } else {
+      alert("Limit für diese Position erreicht!");
+    }
+  }
+}
+
+function nextStep() {
+  const total = selected.tw.length + selected.abw.length + selected.mf.length + selected.st.length;
+  if (total < 11) {
+    alert("Bitte wähle erst alle 11 Spieler aus!");
+    return;
+  }
+  
+  document.getElementById('step1').classList.add('hidden');
+  document.getElementById('step2').classList.remove('hidden');
+
+  const allPicked = [...selected.tw, ...selected.abw, ...selected.mf, ...selected.st];
+  
+  // Schreibt die Namen in das versteckte Feld
+  document.getElementById('hiddenPlayers').value = allPicked.join(", ");
+
+  const capSelect = document.getElementById('capSelect');
+  capSelect.innerHTML = '';
+  allPicked.forEach(n => {
+    let opt = document.createElement('option');
+    opt.value = n; opt.innerHTML = n;
+    capSelect.appendChild(opt);
+  });
+
+  const twelfthSelect = document.getElementById('twelfthSelect');
+  twelfthSelect.innerHTML = '';
+  const allNames = Array.from(document.querySelectorAll('.card b')).map(b => b.innerText);
+  const notPicked = allNames.filter(n => !allPicked.includes(n));
+  [...new Set(notPicked)].forEach(n => {
+    let opt = document.createElement('option');
+    opt.value = n; opt.innerHTML = n;
+    twelfthSelect.appendChild(opt);
+  });
+}
+</script>
+</body>
